@@ -16,12 +16,6 @@ A simple and clean React weather application that auto-detects your location usi
 
 ---
 
-## 🖼️ Preview
-
-> _Add a screenshot or live demo link here if deployed_
-
----
-
 ## 🛠️ Tech Stack
 
 - React
